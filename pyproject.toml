@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contrib-scout"
+version = "0.1.0"
+description = "Find actionable open-source issues with duplicate-PR and policy evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Contrib Scout contributors" }]
+keywords = ["github", "open-source", "contributions", "issues", "pull-requests"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Software Development",
+]
+dependencies = []
+
+[project.scripts]
+contrib-scout = "contrib_scout:main"
+
+[project.urls]
+Repository = "https://github.com/shhrey07/contrib-scout"
+Issues = "https://github.com/shhrey07/contrib-scout/issues"
+
+[tool.setuptools]
+py-modules = ["contrib_scout"]
